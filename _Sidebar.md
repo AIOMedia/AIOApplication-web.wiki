@@ -1,5 +1,5 @@
 * [Home](Home)
-* Getting Started
+* [Getting Started](Getting Started)
 * Application design
   * Introduction
   * Server API
