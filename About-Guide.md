@@ -11,4 +11,4 @@ The **Who ?** section tells you if the page has been written for you or not (by 
 Developers may be interested by this whole guide (technical description and how to use it) but regular users doesn't care about technical purposes and may not understand them.
 
 
-So before reading a page, it's a good idea to check
+So before reading a page, it's a good idea to check this 2 sections. 
