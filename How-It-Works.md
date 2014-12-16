@@ -27,4 +27,26 @@ For **developers** who wants to :
 
 # Server API
 
+## Response
+
+The API implements a Response object which is returned to the client.
+
+The Response contains :
+* a **status code**
+* a **message**
+* optionally some **data**
+
+### Response types
+
+Response type                                             | Application status code | HTTP Status Code | Default message | when should you use it?
+:-------------------------------------------------------- | :---------------------: | :--------------: | :-------------- | :----------------------
+new Response.Default({*} [message])                       | 200                     | 200              | OK              |
+new Response.Accepted({*} [message])                      | 202                     | 202              | Accepted        |
+new Response.Data.Item({{}} data, {*} [message])          | 200                     | 200              | OK              |
+new Response.Data.Collection({array} data, {*} [message]) | 200                     | 200              | OK              |
+new Response.Data.NoResult({*} [message])                 | 200                     | 200              | No result       |
+new Response.Data.NotFound({*} [message])                 | 404                     | 404              | Data Not found  |
+new Response.Data.Created({{}} data, {*} [message])       | 201                     | 201              | Created         |
+new Response.Data.Updated({{}} data, {*} [message])       | 200                     | 200              | Updated         |
+
 # User Interface
