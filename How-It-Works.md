@@ -32,36 +32,45 @@ For **developers** who wants to :
 The API implements a Response object which is returned to the client in **JSON format**.
 
 A response MUST contain at least :
-* a **status code**
-* a **message**
+* a **status code** : a specific status code for the application mapped to an HTTP status code (see list below)
+* a **message**     : a human-readable message that give additional information about what has been occurred on server
 
 It can also contains additional fields (depending on Response type), like data (e.g. a collection, a specific item) or metadata (e.g. pagination, number of results).
 See [Response types](How-It-Works#response-types) for more information about what is contained in each Response type.
 
 ### Application status codes list
 
+Application status are mapped on the HTTP status codes, and have some others for those who lack (which are also mapped to existing HTTP codes).
+This is the exhaustive list of built in status and their respective HTTP status and their default message.
 
-
-This is the exhaustive list of built in status.
-
-Status       | Application status code | HTTP Status Code | Default message       | Description
-:----------- | :---------------------: | :--------------: | :-------------------- | :----------
-OK           | 200                     | 200              | OK                    |
-NO_RESULT    | 200                     | 200              | No result             |
-UPDATED      | 200                     | 200              | Updated               |
-CREATED      | 201                     | 201              | Created               |
-ACCEPTED     | 202                     | 202              | Accepted              |
-BAD_REQUEST  | 400                     | 400              | Bad Request           |
-INVALID      | 400                     | 400              | Invalid Data          |
-NOT_FOUND    | 404                     | 404              | Not found             |
-UNAUTHORIZED | 401                     | 401              | Unauthorized          |
-FORBIDDEN    | 403                     | 403              | Forbidden             |
-SERVER_ERROR | 500                     | 500              | Internal Server Error |
-UNAVAILABLE  | 503                     | 503              | Service Unavailable   |
+Status Key   | Status Code | HTTP Status Code | Message               | Description
+:----------- | :---------: | :--------------: | :-------------------- | :----------
+OK           | 200         | 200              | OK                    |
+NO_RESULT    | 200         | 200              | No result             |
+UPDATED      | 200         | 200              | Updated               |
+CREATED      | 201         | 201              | Created               |
+ACCEPTED     | 202         | 202              | Accepted              |
+BAD_REQUEST  | 400         | 400              | Bad Request           |
+INVALID      | 400         | 400              | Invalid Data          |
+NOT_FOUND    | 404         | 404              | Not found             |
+UNAUTHORIZED | 401         | 401              | Unauthorized          |
+FORBIDDEN    | 403         | 403              | Forbidden             |
+SERVER_ERROR | 500         | 500              | Internal Server Error |
+UNAVAILABLE  | 503         | 503              | Service Unavailable   |
 
 ### Response types
 
+AIOMedia comes with a pre-built set of Response types.
+
+Response types are shorthands to create the correct Response Object (with the correct status and message) for the most common responses you need.
+This permits a normalization of the API Responses and avoid you to rack your brains to know witch status use for your response.
+
+AIOMedia comes with a set of constructors which will build the correct Response object for you (so you don't need ).
+
+All Response constructors accept a custom message, if you want to provide more detailed information about what occurred on server (e.g. User Created instead of Created).
+
 #### Default OK Responses
+
 
 ```node
 new Response.Default([message]);
