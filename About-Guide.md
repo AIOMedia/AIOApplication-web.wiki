@@ -13,4 +13,4 @@ Developers may be interested by this whole guide (technical description and how 
 
 So before reading a page, it's a good idea to check this 2 sections.
 
-Globally, if you don't have technical skills, skip the [How It Works]() section and jump to [How To Use]().
+Globally, if you don't have technical skills, skip the [How It Works](How-It-Works) section and jump to [How To Use](How-To-Use).
