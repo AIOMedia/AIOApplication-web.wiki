@@ -20,7 +20,7 @@ For **developers** who wants to :
 
 ## How to do this ?
 
-# Internationalization
+# Internationalization & Localization
 
 **Why ?**
 
@@ -40,9 +40,11 @@ See [Response types](How-It-Works#response-types) for more information about wha
 
 ### Application status codes list
 
+
+
 This is the exhaustive list of built in status.
 
-Status       | Application status code | HTTP Status Code | Default message       | description
+Status       | Application status code | HTTP Status Code | Default message       | Description
 :----------- | :---------------------: | :--------------: | :-------------------- | :----------
 OK           | 200                     | 200              | OK                    |
 NO_RESULT    | 200                     | 200              | No result             |
@@ -59,22 +61,66 @@ UNAVAILABLE  | 503                     | 503              | Service Unavailable 
 
 ### Response types
 
-#### Default Responses
+#### Default OK Responses
 
-new Response.Default({*} [message])
-new Response.Accepted({*} [message])
+```node
+new Response.Default([message]);
+```
+
+```node
+new Response.Accepted([message]);
+```
 
 #### Data Responses
 
-new Response.Data.Item({{}} data, {*} [message])
-new Response.Data.Collection({array} data, {*} [message])
-new Response.Data.NoResult({*} [message])
-new Response.Data.NotFound({*} [message])
-new Response.Data.Created({{}} data, {*} [message])
-new Response.Data.Updated({{}} data, {*} [message])
+```node
+new Response.Data.Item(data, [message]);
+```
+
+```node
+new Response.Data.Collection(data, [message]);
+```
+
+```node
+new Response.Data.Created(data, [message]);
+```
+
+```node
+new Response.Data.Updated(data, [message]);
+```
+
+```node
+new Response.Data.NoResult([message]);
+```
+
+```node
+new Response.Data.NotFound([message]);
+```
+
+```node
+new Response.Data.Invalid(data, errors, [message]);
+```
 
 #### Error Response
 
+```node
+new Response.Error.NotFound([message]);
+```
 
+```node
+new Response.Error.Unauthorized([message]);
+```
+
+```node
+new Response.Error.Forbidden([message]);
+```
+
+```node
+new Response.Error.Internal([message]);
+```
+
+```node
+new Response.Error.Unavailable([message]);
+```
 
 # User Interface
