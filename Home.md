@@ -1,4 +1,4 @@
-Welcome to the AIOApplication wiki!
+[[images/logo-high.png]]
 
 # What is AIOMedia ?
 
