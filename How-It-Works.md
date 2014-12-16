@@ -40,20 +40,40 @@ See [Response types](How-It-Works#response-types) for more information about wha
 
 ### Application status codes list
 
-This the exhaustive list of built in sta
+This is the exhaustive list of built in status.
 
-Response type                                             | Application status code | HTTP Status Code | Default message | when should you use it?
-:-------------------------------------------------------- | :---------------------: | :--------------: | :-------------- | :----------------------
-new Response.Default({*} [message])                       | 200                     | 200              | OK              |
-new Response.Accepted({*} [message])                      | 202                     | 202              | Accepted        |
-new Response.Data.Item({{}} data, {*} [message])          | 200                     | 200              | OK              |
-new Response.Data.Collection({array} data, {*} [message]) | 200                     | 200              | OK              |
-new Response.Data.NoResult({*} [message])                 | 200                     | 200              | No result       |
-new Response.Data.NotFound({*} [message])                 | 404                     | 404              | Data Not found  |
-new Response.Data.Created({{}} data, {*} [message])       | 201                     | 201              | Created         |
-new Response.Data.Updated({{}} data, {*} [message])       | 200                     | 200              | Updated         |
+Status       | Application status code | HTTP Status Code | Default message       | description
+:----------- | :---------------------: | :--------------: | :-------------------- | :----------
+OK           | 200                     | 200              | OK                    |
+NO_RESULT    | 200                     | 200              | No result             |
+UPDATED      | 200                     | 200              | Updated               |
+CREATED      | 201                     | 201              | Created               |
+ACCEPTED     | 202                     | 202              | Accepted              |
+BAD_REQUEST  | 400                     | 400              | Bad Request           |
+INVALID      | 400                     | 400              | Invalid Data          |
+NOT_FOUND    | 404                     | 404              | Not found             |
+UNAUTHORIZED | 401                     | 401              | Unauthorized          |
+FORBIDDEN    | 403                     | 403              | Forbidden             |
+SERVER_ERROR | 500                     | 500              | Internal Server Error |
+UNAVAILABLE  | 503                     | 503              | Service Unavailable   |
 
 ### Response types
+
+#### Default Responses
+
+new Response.Default({*} [message])
+new Response.Accepted({*} [message])
+
+#### Data Responses
+
+new Response.Data.Item({{}} data, {*} [message])
+new Response.Data.Collection({array} data, {*} [message])
+new Response.Data.NoResult({*} [message])
+new Response.Data.NotFound({*} [message])
+new Response.Data.Created({{}} data, {*} [message])
+new Response.Data.Updated({{}} data, {*} [message])
+
+#### Error Response
 
 
 
