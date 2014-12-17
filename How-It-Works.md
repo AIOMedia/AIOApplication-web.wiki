@@ -65,12 +65,11 @@ AIOMedia comes with a pre-built set of Response types.
 Response types are shorthands to create the correct Response Object (with the correct status and message) for the most common responses you need.
 This permits a normalization of the API Responses and avoid you to rack your brains to know witch status use for your response.
 
-AIOMedia comes with a set of constructors which will build the correct Response object for you (so you don't need ).
-
 All Response constructors accept a custom message, if you want to provide more detailed information about what occurred on server (e.g. User Created instead of Created).
 
-#### Default OK Responses
+Below you'll find the list of Response types and when to use it.
 
+#### Default OK Responses
 
 ```node
 new Response.Default([message]);
