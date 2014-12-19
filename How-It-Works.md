@@ -20,6 +20,49 @@ For **developers** who wants to :
 
 ## How to do this ?
 
+# Project architecture
+
+Basically, this application is an aggregate of two applications : the **Server** and the **Client**.
+
+## Whole file structure
+
+```
+|- bin/
+|  `- www
+|- client/
+|  |- public/
+|  |  |- css/
+|  |  |- fonts/
+|  |  |- images/
+|  |  |- js/
+|  |  |- less/
+|  |  `- favicon.ico
+|  |- src/
+|  `- index.html
+`- server/
+```
+
+## Server Application
+
+It is a RESTful API provided by Node.js.
+
+Files and directories of the Server are :
+* `bin/`         contains the application commands
+  * `www`        start command of the **Server**
+* `server/`      contains the **Server** application
+
+## Client Application
+
+It is an HTML/AngularJS user interface completely independent from the **Server**.
+It will call the Server API with AJAX to retrieve JSON data.
+As it's just HTML & JavaScript, it doesn't require any server side process to run.
+
+Files and directories of the Client are :
+* `client/`      contains the **Client** application
+  * `public/`    contains all public assets (css, images, js, less, favicon, etc.)
+  * `src/`       contains AngularJs source files
+  * `index.html` entry point of the **Client**
+
 # Internationalization & Localization
 
 **Why ?**
