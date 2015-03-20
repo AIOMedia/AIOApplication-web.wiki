@@ -106,7 +106,7 @@ UNAVAILABLE  | 503         | 503              | Service Unavailable   |
 AIOMedia comes with a pre-built set of Response types.
 
 Response types are shorthands to create the correct Response Object (with the correct status and message) for the most common responses you need.
-This permits a normalization of the API Responses and avoid you to rack your brains to know witch status use for your response.
+This permits a normalization of the API Responses and avoid you to rack your brains to know which status use for your response.
 
 All Response constructors accept a custom message, if you want to provide more detailed information about what occurred on server (e.g. User Created instead of Created).
 
